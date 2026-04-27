@@ -1,0 +1,61 @@
+{
+  "name": "preact-device",
+  "version": "1.0.0-beta.0",
+  "description": "Modern, minimal device detection for Preact (and React via preact/compat). ~563B brotli, SSR-safe, tree-shakeable.",
+  "keywords": [
+    "preact",
+    "react",
+    "device-detect",
+    "user-agent",
+    "ua",
+    "is-mobile",
+    "is-ios",
+    "is-android",
+    "ssr",
+    "responsive",
+    "mobile-detection"
+  ],
+  "license": "MIT",
+  "type": "module",
+  "main": "./dist/index.js",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "sideEffects": false,
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "prepublishOnly": "rm -rf dist && pnpm run build"
+  },
+  "peerDependencies": {
+    "preact": ">=10"
+  },
+  "devDependencies": {
+    "preact": "^10.29.1",
+    "typescript": "^5.4.0"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/madenowhere/preact-device.git"
+  },
+  "homepage": "https://github.com/madenowhere/preact-device#readme",
+  "bugs": {
+    "url": "https://github.com/madenowhere/preact-device/issues"
+  },
+  "author": "madenowhere <r@madenowhere.com>",
+  "publishConfig": {
+    "access": "public"
+  }
+}
