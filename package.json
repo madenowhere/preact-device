@@ -1,6 +1,6 @@
 {
   "name": "preact-device",
-  "version": "1.0.0-beta.0",
+  "version": "1.0.0-beta.1",
   "description": "Modern, minimal device detection for Preact (and React via preact/compat). ~563B brotli, SSR-safe, tree-shakeable.",
   "keywords": [
     "preact",
@@ -54,7 +54,7 @@
   "bugs": {
     "url": "https://github.com/madenowhere/preact-device/issues"
   },
-  "author": "madenowhere <r@madenowhere.com>",
+  "author": "rohanrehman <r@rohanrehman.com>",
   "publishConfig": {
     "access": "public"
   }
